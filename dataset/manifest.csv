@@ -1,0 +1,2 @@
+scenario,episodes,max_timesteps,seed,total_timesteps,total_return,npz_path,parquet_path
+MMM2,10,200,0,416,19.286307053941908,dataset/smaclite_MMM2_random_seed0.npz,dataset/smaclite_MMM2_random_seed0.parquet
